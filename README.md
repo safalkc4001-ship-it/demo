@@ -9,7 +9,7 @@ while css control i'ts appearance.
 Learning HTML is a useful first step because it teaches you how browsers organize heading , paragraph , images ,
 links , lists , and other types of content.
    
-![laptop displaying design code on the desk](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1OXr6MVorcZx3mqRCozHwklAa0nOt0I3Rdjs2IH-9bw&s)
+![laptop displaying design code on the desk](https://cdn.stocksnap.io/img-thumbs/960w/laptop-computer_W0RUS6FWBJ.jpg)
 
 ### HTML elements demonstrated
 This beginner-friendly webpage includes the following elements:
